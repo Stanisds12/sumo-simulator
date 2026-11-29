@@ -46,6 +46,6 @@ The first command takes about 3 minutes. The second prints the metrics and write
 
 ## Known limitations
 
-- The map extract was not dated, so the exact OpenStreetMap version cannot be recovered.
+- The network was converted on 8 October 2026 (see the header of `scenario/coimbra.net.xml`). The date on which the OpenStreetMap extract was downloaded was not recorded, so the exact map version cannot be recovered.
 - Car, bicycle and pedestrian demand is random (`randomTrips.py`) and not calibrated with traffic counts.
 - Bus lines, frequencies and passenger flows are approximations and are not the official timetables of Metro Mondego or SMTUC.
