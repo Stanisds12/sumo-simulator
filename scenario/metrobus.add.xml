@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<additional>
+    <busStop id="smm_Portagem_0" name="Portagem" lane="-1379011132#3_1" startPos="28.5" endPos="58.5" friendlyPos="true"/>
+    <busStop id="smm_Aeminium_1" name="Aeminium" lane="-1547575394#1_1" startPos="4.9" endPos="34.9" friendlyPos="true"/>
+    <busStop id="smm_Arnado_2" name="Arnado" lane="-174739272#2_1" startPos="0.0" endPos="30.0" friendlyPos="true"/>
+    <busStop id="smm_Acude_3" name="Açude" lane="-174739272#0_1" startPos="252.5" endPos="282.5" friendlyPos="true"/>
+    <busStop id="smm_CasadoSal_4" name="Casa do Sal" lane="-931776111_1" startPos="342.1" endPos="372.1" friendlyPos="true"/>
+    <busStop id="smm_CoimbraB_5" name="Coimbra B" lane="1550444975_1" startPos="14.3" endPos="44.3" friendlyPos="true"/>
+    <busStop id="smm_CoimbraB_6" name="Coimbra B" lane="1533630154#1_1" startPos="33.4" endPos="63.4" friendlyPos="true"/>
+    <busStop id="smm_CasadoSal_7" name="Casa do Sal" lane="58470169#1_1" startPos="50.6" endPos="80.6" friendlyPos="true"/>
+    <busStop id="smm_Acude_8" name="Açude" lane="1481089891_1" startPos="8.3" endPos="38.3" friendlyPos="true"/>
+    <busStop id="smm_Arnado_9" name="Arnado" lane="174739272#2_1" startPos="45.9" endPos="75.9" friendlyPos="true"/>
+    <busStop id="smm_Aeminium_10" name="Aeminium" lane="1547575394#1_1" startPos="0.0" endPos="30.0" friendlyPos="true"/>
+    <busStop id="smm_Portagem_11" name="Portagem" lane="1379011132#3_1" startPos="29.3" endPos="59.3" friendlyPos="true"/>
+    <busStop id="smm_LojadoCidadao_12" name="Loja do Cidadão" lane="1360758251#1_1" startPos="0.0" endPos="30.0" friendlyPos="true"/>
+    <busStop id="smm_Camara_13" name="Câmara" lane="1360758256#2_1" startPos="11.6" endPos="41.6" friendlyPos="true"/>
+    <busStop id="smm_Mercado_14" name="Mercado" lane="-1554634630_1" startPos="1.2" endPos="31.2" friendlyPos="true"/>
+    <busStop id="smm_Republica_15" name="República" lane="1436354433#8_1" startPos="54.9" endPos="84.9" friendlyPos="true"/>
+    <busStop id="smm_Republica_16" name="República" lane="1356334934#1_1" startPos="0.0" endPos="30.0" friendlyPos="true"/>
+    <busStop id="smm_Mercado_17" name="Mercado" lane="1436354434#2_1" startPos="0.0" endPos="21.0" friendlyPos="true"/>
+    <busStop id="smm_Camara_18" name="Câmara" lane="174858417#1_1" startPos="0.0" endPos="30.0" friendlyPos="true"/>
+    <busStop id="smm_LojadoCidadao_19" name="Loja do Cidadão" lane="1550418129_1" startPos="0.0" endPos="29.9" friendlyPos="true"/>
+</additional>

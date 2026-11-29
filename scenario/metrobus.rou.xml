@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes>
+    <vType id="metrobus" vClass="bus" length="18" width="2.55" maxSpeed="13.89" accel="1.2" decel="2.5" guiShape="bus/flexible" color="255,204,0" personCapacity="150" boardingDuration="0.5"/>
+    <route id="r_CoimbraB" edges="-1379011132#3 -1379011132#2 -1379011132#1 1547575403 1444076522 -472730034 -1547575393#1 -1547575393#0 -1547575394#1 -1547575394#0 -693293553#1 -693293553#0 -174739272#3 -174739272#2 -174739272#1 -174739272#0 -931776111 -58470169#0 1550418118#1 1550418119 1550444975 1533630154#1 1550418120 -1550418118#1 -1550418118#0 58470169#1 1481089891 174739272#1 174739272#2 174739272#3 174739272#4 693293553#1 1547575394#0 1547575394#1 1547575393#0 1547575393#1 1182309389 -1433109290#0 1379011132#1 1379011132#2 1379011132#3" repeat="4">
+        <stop busStop="smm_Portagem_0" duration="20"/>
+        <stop busStop="smm_Aeminium_1" duration="20"/>
+        <stop busStop="smm_Arnado_2" duration="20"/>
+        <stop busStop="smm_Acude_3" duration="20"/>
+        <stop busStop="smm_CasadoSal_4" duration="20"/>
+        <stop busStop="smm_CoimbraB_5" duration="20"/>
+        <stop busStop="smm_CoimbraB_6" duration="20"/>
+        <stop busStop="smm_CasadoSal_7" duration="20"/>
+        <stop busStop="smm_Acude_8" duration="20"/>
+        <stop busStop="smm_Arnado_9" duration="20"/>
+        <stop busStop="smm_Aeminium_10" duration="20"/>
+        <stop busStop="smm_Portagem_11" duration="20"/>
+    </route>
+    <route id="r_Republica" edges="-1379011132#3 -1379011132#2 -1379011132#1 1547575403 1444076522 -472730034 -1547575393#1 -1547575393#0 -1547575394#1 1547575394#1 1372103840#0 1360758251#1 1360758256#1 1360758256#2 1057361171 1354954627 14007891#1 14007891#2 1357772270 959824749#1 959824749#2 -1554634630 1436354433#0 1436354433#1 778401757 786119379#0 1436354433#4 1436354433#5 1436354433#6 1436354433#8 1560648623#1 1560648623#2 1560648624#2 1560648624#3 1356334934#1 1356334934#2 1557432404 1436354434#2 1554634630 -959824749#2 -959824749#1 -959824749#0 -14007891#2 -14007891#1 -14007891#0 -1057361171 1360759210 174858417#1 174858417#2 174858417#3 1550418129 -1372103840#0 -1547575394#1 -1547575394#0 1552501848#0 1552501848#1 1552501847 1182309389 -1433109290#0 1379011132#1 1379011132#2 1379011132#3" repeat="4">
+        <stop busStop="smm_Portagem_0" duration="20"/>
+        <stop busStop="smm_Aeminium_1" duration="20"/>
+        <stop busStop="smm_LojadoCidadao_12" duration="20"/>
+        <stop busStop="smm_Camara_13" duration="20"/>
+        <stop busStop="smm_Mercado_14" duration="20"/>
+        <stop busStop="smm_Republica_15" duration="20"/>
+        <stop busStop="smm_Republica_16" duration="20"/>
+        <stop busStop="smm_Mercado_17" duration="20"/>
+        <stop busStop="smm_Camara_18" duration="20"/>
+        <stop busStop="smm_LojadoCidadao_19" duration="20"/>
+        <stop busStop="smm_Aeminium_1" duration="20"/>
+        <stop busStop="smm_Portagem_11" duration="20"/>
+    </route>
+    <vehicle id="metrobus_CoimbraB_0" type="metrobus" route="r_CoimbraB" line="CoimbraB" depart="0" departLane="best"/>
+    <vehicle id="metrobus_Republica_1" type="metrobus" route="r_Republica" line="Republica" depart="120" departLane="best"/>
+    <vehicle id="metrobus_CoimbraB_2" type="metrobus" route="r_CoimbraB" line="CoimbraB" depart="450" departLane="best"/>
+    <vehicle id="metrobus_Republica_3" type="metrobus" route="r_Republica" line="Republica" depart="570" departLane="best"/>
+</routes>

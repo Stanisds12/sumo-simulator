@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<additional>
+    <busStop id="smtuc_0_CasadoSalRotunda" name="Casa do Sal (Rotunda)" lane="778753743_1" startPos="2.2" endPos="17.2" friendlyPos="true"/>
+    <busStop id="smtuc_1_EstacaoCoimbraB" name="Estação Coimbra B" lane="668964737#3_0" startPos="24.0" endPos="39.0" friendlyPos="true"/>
+    <busStop id="smtuc_2_EstacaoCoimbraBRua" name="Estação Coimbra-B (Rua do Padrão)" lane="121178844_0" startPos="67.4" endPos="82.4" friendlyPos="true"/>
+    <busStop id="smtuc_3_CasadoSalParqueEco" name="Casa do Sal (Parque Ecovia Oeste)" lane="778753760_0" startPos="0.0" endPos="15.0" friendlyPos="true"/>
+    <busStop id="smtuc_4_LargodoArnadoAveni" name="Largo do Arnado (Avenida Fernão de Magalhães)" lane="17911431#1_1" startPos="2.4" endPos="17.4" friendlyPos="true"/>
+    <busStop id="smtuc_5_FernaodeMagalhaes" name="Fernão de Magalhães" lane="1044478653#0_1" startPos="7.5" endPos="22.5" friendlyPos="true"/>
+    <busStop id="smtuc_6_LojadoCidadao" name="Loja do Cidadão" lane="1044478655#0_1" startPos="41.8" endPos="56.8" friendlyPos="true"/>
+    <busStop id="smtuc_7_PortagemBeiraRio" name="Portagem (Beira Rio)" lane="1434260277_0" startPos="3.9" endPos="18.9" friendlyPos="true"/>
+    <busStop id="smtuc_8_MosteirodeSantaCla" name="Mosteiro de Santa Clara-a-Velha" lane="169846341#0_1" startPos="15.4" endPos="30.4" friendlyPos="true"/>
+    <busStop id="smtuc_9_GuardaInglesa" name="Guarda Inglesa" lane="303537813#3_1" startPos="10.1" endPos="25.1" friendlyPos="true"/>
+    <busStop id="smtuc_10_GuardaInglesa" name="Guarda Inglesa" lane="144161306#1_1" startPos="99.2" endPos="114.2" friendlyPos="true"/>
+    <busStop id="smtuc_11_MosteirodeSantaCla" name="Mosteiro de Santa Clara-a-Velha" lane="-781961095_1" startPos="38.6" endPos="53.6" friendlyPos="true"/>
+    <busStop id="smtuc_12_Portagem" name="Portagem" lane="780719113#1_0" startPos="12.5" endPos="27.5" friendlyPos="true"/>
+    <busStop id="smtuc_13_LojadoCidadao" name="Loja do Cidadão" lane="-1045524257_1" startPos="23.5" endPos="38.5" friendlyPos="true"/>
+    <busStop id="smtuc_14_FernaodeMagalhaesC" name="Fernão de Magalhães (Central Rodoviária)" lane="579400261#1_0" startPos="48.3" endPos="63.3" friendlyPos="true"/>
+    <busStop id="smtuc_15_CasadoSalParqueEco" name="Casa do Sal (Parque Ecovia Jardim)" lane="387956564#1_0" startPos="40.5" endPos="55.5" friendlyPos="true"/>
+    <busStop id="smtuc_16_PortagemBeiraRio" name="Portagem (Beira Rio)" lane="1434260277_0" startPos="3.9" endPos="18.9" friendlyPos="true"/>
+    <busStop id="smtuc_17_Portagem" name="Portagem" lane="780719113#1_0" startPos="12.5" endPos="27.5" friendlyPos="true"/>
+    <busStop id="smtuc_18_LojadoCidadao" name="Loja do Cidadão" lane="-1045524257_1" startPos="23.5" endPos="38.5" friendlyPos="true"/>
+    <busStop id="smtuc_19_PalaciodaJustica" name="Palácio da Justiça" lane="23189001_0" startPos="76.2" endPos="91.2" friendlyPos="true"/>
+    <busStop id="smtuc_20_FernaodeMagalhaes" name="Fernão de Magalhães" lane="1044478653#0_1" startPos="7.5" endPos="22.5" friendlyPos="true"/>
+    <busStop id="smtuc_21_LojadoCidadao" name="Loja do Cidadão" lane="1044478655#0_1" startPos="41.8" endPos="56.8" friendlyPos="true"/>
+    <busStop id="smtuc_22_JardimdaManga" name="Jardim da Manga" lane="14007891#1_1" startPos="16.5" endPos="31.5" friendlyPos="true"/>
+    <busStop id="smtuc_23_MercadoMunicipal" name="Mercado Municipal" lane="14033481#1_0" startPos="4.7" endPos="19.7" friendlyPos="true"/>
+    <busStop id="smtuc_24_PracadaRepublica" name="Praça da República" lane="782895946#1_1" startPos="62.0" endPos="77.0" friendlyPos="true"/>
+    <busStop id="smtuc_25_CastroMatoso" name="Castro Matoso" lane="15069081_0" startPos="36.1" endPos="51.1" friendlyPos="true"/>
+    <busStop id="smtuc_26_AlamedaJulioHenriq" name="Alameda Júlio Henriques (ARS Centro)" lane="23321888#2_0" startPos="20.5" endPos="35.5" friendlyPos="true"/>
+    <busStop id="smtuc_27_ArcosdoJardimJardi" name="Arcos do Jardim / Jardim Botânico" lane="1507543228#0_0" startPos="0.5" endPos="15.5" friendlyPos="true"/>
+    <busStop id="smtuc_28_PracadaRepublica" name="Praça da República" lane="345410789#1_0" startPos="0.0" endPos="15.0" friendlyPos="true"/>
+    <busStop id="smtuc_29_Manutencao" name="Manutenção" lane="1557432404_0" startPos="0.0" endPos="15.0" friendlyPos="true"/>
+    <busStop id="smtuc_30_EstacaoNova" name="Estação Nova" lane="120807818#0_1" startPos="12.6" endPos="27.6" friendlyPos="true"/>
+</additional>

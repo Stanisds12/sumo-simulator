@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <input>
+        <net-file value="coimbra.net.xml"/>
+        <route-files value="metrobus.rou.xml,smtuc.rou.xml,passageiros.rou.xml,carros.rou.xml,bicicletas.rou.xml,peoes.rou.xml"/>
+        <additional-files value="metrobus.add.xml,smtuc.add.xml,coimbra.poly.xml"/>
+    </input>
+    <time>
+        <begin value="0"/>
+        <end value="1800"/>
+    </time>
+    <processing>
+        <ignore-route-errors value="true"/>
+        <time-to-teleport value="300"/>
+        <ignore-junction-blocker value="10"/>
+        <time-to-impatience value="30"/>
+        <collision.action value="warn"/>
+    </processing>
+    <output>
+        <stop-output value="paragens.xml"/>
+    </output>
+    <report>
+        <no-step-log value="true"/>
+    </report>
+    <gui_only>
+        <gui-settings-file value="vista.xml"/>
+        <start value="false"/>
+    </gui_only>
+</configuration>

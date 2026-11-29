@@ -1,0 +1,463 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes>
+    <personFlow id="pax_0" begin="0" end="1650" period="120" color="255,140,0">
+        <walk from="1564314981" busStop="smtuc_0_CasadoSalRotunda"/>
+        <ride busStop="smtuc_8_MosteirodeSantaCla" lines="SMTUC_A"/>
+        <walk to="839071969#1"/>
+    </personFlow>
+    <personFlow id="pax_1" begin="0" end="1650" period="75" color="255,140,0">
+        <walk from="-800153239#0" busStop="smtuc_0_CasadoSalRotunda"/>
+        <ride busStop="smtuc_14_FernaodeMagalhaesC" lines="SMTUC_A"/>
+        <walk to="58470156#2"/>
+    </personFlow>
+    <personFlow id="pax_2" begin="0" end="1650" period="75" color="255,140,0">
+        <walk from="-1564314977#0" busStop="smtuc_1_EstacaoCoimbraB"/>
+        <ride busStop="smtuc_9_GuardaInglesa" lines="SMTUC_A"/>
+        <walk to="158757998"/>
+    </personFlow>
+    <personFlow id="pax_3" begin="0" end="1650" period="90" color="255,140,0">
+        <walk from="-257571428" busStop="smtuc_1_EstacaoCoimbraB"/>
+        <ride busStop="smtuc_12_Portagem" lines="SMTUC_A"/>
+        <walk to="1063184232"/>
+    </personFlow>
+    <personFlow id="pax_4" begin="0" end="1650" period="60" color="255,140,0">
+        <walk from="287271681#1" busStop="smtuc_2_EstacaoCoimbraBRua"/>
+        <ride busStop="smtuc_11_MosteirodeSantaCla" lines="SMTUC_A"/>
+        <walk to="838883523"/>
+    </personFlow>
+    <personFlow id="pax_5" begin="0" end="1650" period="120" color="255,140,0">
+        <walk from="1533630154#0" busStop="smtuc_2_EstacaoCoimbraBRua"/>
+        <ride busStop="smtuc_14_FernaodeMagalhaesC" lines="SMTUC_A"/>
+        <walk to="1037255803"/>
+    </personFlow>
+    <personFlow id="pax_6" begin="0" end="1650" period="60" color="255,140,0">
+        <walk from="-1315902900" busStop="smtuc_3_CasadoSalParqueEco"/>
+        <ride busStop="smtuc_4_LargodoArnadoAveni" lines="SMTUC_A"/>
+        <walk to="-118793517"/>
+    </personFlow>
+    <personFlow id="pax_7" begin="0" end="1650" period="75" color="255,140,0">
+        <walk from="780368922#2" busStop="smtuc_3_CasadoSalParqueEco"/>
+        <ride busStop="smtuc_13_LojadoCidadao" lines="SMTUC_A"/>
+        <walk to="122528643#0"/>
+    </personFlow>
+    <personFlow id="pax_8" begin="0" end="1650" period="120" color="255,140,0">
+        <walk from="118793181#1" busStop="smtuc_4_LargodoArnadoAveni"/>
+        <ride busStop="smtuc_5_FernaodeMagalhaes" lines="SMTUC_A"/>
+        <walk to="17911431#1"/>
+    </personFlow>
+    <personFlow id="pax_9" begin="0" end="1650" period="75" color="255,140,0">
+        <walk from="169529049#4" busStop="smtuc_4_LargodoArnadoAveni"/>
+        <ride busStop="smtuc_14_FernaodeMagalhaesC" lines="SMTUC_A"/>
+        <walk to="112543793#0"/>
+    </personFlow>
+    <personFlow id="pax_10" begin="0" end="1650" period="60" color="255,140,0">
+        <walk from="-58429893#1" busStop="smtuc_5_FernaodeMagalhaes"/>
+        <ride busStop="smtuc_10_GuardaInglesa" lines="SMTUC_A"/>
+        <walk to="1283507647"/>
+    </personFlow>
+    <personFlow id="pax_11" begin="0" end="1650" period="90" color="255,140,0">
+        <walk from="169530375" busStop="smtuc_5_FernaodeMagalhaes"/>
+        <ride busStop="smtuc_13_LojadoCidadao" lines="SMTUC_A"/>
+        <walk to="51283645#0"/>
+    </personFlow>
+    <personFlow id="pax_12" begin="0" end="1650" period="90" color="255,140,0">
+        <walk from="122528645#4" busStop="smtuc_6_LojadoCidadao"/>
+        <ride busStop="smtuc_8_MosteirodeSantaCla" lines="SMTUC_A"/>
+        <walk to="280039249#0"/>
+    </personFlow>
+    <personFlow id="pax_13" begin="0" end="1650" period="60" color="255,140,0">
+        <walk from="-58473612#2" busStop="smtuc_6_LojadoCidadao"/>
+        <ride busStop="smtuc_11_MosteirodeSantaCla" lines="SMTUC_A"/>
+        <walk to="281336034#2"/>
+    </personFlow>
+    <personFlow id="pax_14" begin="0" end="1650" period="60" color="255,140,0">
+        <walk from="143436658#0" busStop="smtuc_7_PortagemBeiraRio"/>
+        <ride busStop="smtuc_9_GuardaInglesa" lines="SMTUC_A"/>
+        <walk to="1283446294#1"/>
+    </personFlow>
+    <personFlow id="pax_15" begin="0" end="1650" period="60" color="255,140,0">
+        <walk from="-1379011132#5" busStop="smtuc_7_PortagemBeiraRio"/>
+        <ride busStop="smtuc_11_MosteirodeSantaCla" lines="SMTUC_A"/>
+        <walk to="666337441#3"/>
+    </personFlow>
+    <personFlow id="pax_16" begin="0" end="1650" period="75" color="255,140,0">
+        <walk from="1187505806#4" busStop="smtuc_8_MosteirodeSantaCla"/>
+        <ride busStop="smtuc_9_GuardaInglesa" lines="SMTUC_A"/>
+        <walk to="-1187505806#3"/>
+    </personFlow>
+    <personFlow id="pax_17" begin="0" end="1650" period="120" color="255,140,0">
+        <walk from="60811837#0" busStop="smtuc_8_MosteirodeSantaCla"/>
+        <ride busStop="smtuc_14_FernaodeMagalhaesC" lines="SMTUC_A"/>
+        <walk to="199412889#1"/>
+    </personFlow>
+    <personFlow id="pax_18" begin="0" end="1650" period="75" color="255,140,0">
+        <walk from="779012909#3" busStop="smtuc_9_GuardaInglesa"/>
+        <ride busStop="smtuc_10_GuardaInglesa" lines="SMTUC_A"/>
+        <walk to="1067045065#2"/>
+    </personFlow>
+    <personFlow id="pax_19" begin="0" end="1650" period="90" color="255,140,0">
+        <walk from="-1283507649" busStop="smtuc_9_GuardaInglesa"/>
+        <ride busStop="smtuc_13_LojadoCidadao" lines="SMTUC_A"/>
+        <walk to="122723201"/>
+    </personFlow>
+    <personFlow id="pax_20" begin="0" end="1650" period="120" color="255,140,0">
+        <walk from="838883518" busStop="smtuc_10_GuardaInglesa"/>
+        <ride busStop="smtuc_11_MosteirodeSantaCla" lines="SMTUC_A"/>
+        <walk to="779012897#0"/>
+    </personFlow>
+    <personFlow id="pax_21" begin="0" end="1650" period="60" color="255,140,0">
+        <walk from="-169846346#2" busStop="smtuc_10_GuardaInglesa"/>
+        <ride busStop="smtuc_13_LojadoCidadao" lines="SMTUC_A"/>
+        <walk to="122528647#1"/>
+    </personFlow>
+    <personFlow id="pax_22" begin="0" end="1650" period="60" color="255,140,0">
+        <walk from="169846336#1" busStop="smtuc_11_MosteirodeSantaCla"/>
+        <ride busStop="smtuc_12_Portagem" lines="SMTUC_A"/>
+        <walk to="300878962#3"/>
+    </personFlow>
+    <personFlow id="pax_23" begin="0" end="1650" period="75" color="255,140,0">
+        <walk from="60809414#1" busStop="smtuc_11_MosteirodeSantaCla"/>
+        <ride busStop="smtuc_15_CasadoSalParqueEco" lines="SMTUC_A"/>
+        <walk to="174514405#0"/>
+    </personFlow>
+    <personFlow id="pax_24" begin="0" end="1650" period="75" color="255,140,0">
+        <walk from="11406253#3" busStop="smtuc_12_Portagem"/>
+        <ride busStop="smtuc_13_LojadoCidadao" lines="SMTUC_A"/>
+        <walk to="1564276697#0"/>
+    </personFlow>
+    <personFlow id="pax_25" begin="0" end="1650" period="120" color="255,140,0">
+        <walk from="1126933118#1" busStop="smtuc_12_Portagem"/>
+        <ride busStop="smtuc_14_FernaodeMagalhaesC" lines="SMTUC_A"/>
+        <walk to="199412889#1"/>
+    </personFlow>
+    <personFlow id="pax_26" begin="0" end="1650" period="60" color="255,140,0">
+        <walk from="122530023#6" busStop="smtuc_13_LojadoCidadao"/>
+        <ride busStop="smtuc_14_FernaodeMagalhaesC" lines="SMTUC_A"/>
+        <walk to="959895566"/>
+    </personFlow>
+    <personFlow id="pax_27" begin="0" end="1650" period="90" color="255,140,0">
+        <walk from="-1379011132#0" busStop="smtuc_13_LojadoCidadao"/>
+        <ride busStop="smtuc_15_CasadoSalParqueEco" lines="SMTUC_A"/>
+        <walk to="-800153239#0"/>
+    </personFlow>
+    <personFlow id="pax_28" begin="0" end="1650" period="120" color="255,140,0">
+        <walk from="784400756#1" busStop="smtuc_14_FernaodeMagalhaesC"/>
+        <ride busStop="smtuc_15_CasadoSalParqueEco" lines="SMTUC_A"/>
+        <walk to="-174739272#0"/>
+    </personFlow>
+    <personFlow id="pax_29" begin="0" end="1650" period="75" color="255,140,0">
+        <walk from="300878962#3" busStop="smtuc_16_PortagemBeiraRio"/>
+        <ride busStop="smtuc_17_Portagem" lines="SMTUC_B"/>
+        <walk to="1341438254"/>
+    </personFlow>
+    <personFlow id="pax_30" begin="0" end="1650" period="60" color="255,140,0">
+        <walk from="169530710#3" busStop="smtuc_16_PortagemBeiraRio"/>
+        <ride busStop="smtuc_19_PalaciodaJustica" lines="SMTUC_B"/>
+        <walk to="17955680"/>
+    </personFlow>
+    <personFlow id="pax_31" begin="0" end="1650" period="60" color="255,140,0">
+        <walk from="1063184232" busStop="smtuc_17_Portagem"/>
+        <ride busStop="smtuc_19_PalaciodaJustica" lines="SMTUC_B"/>
+        <walk to="120807816#0"/>
+    </personFlow>
+    <personFlow id="pax_32" begin="0" end="1650" period="75" color="255,140,0">
+        <walk from="-1379011132#8" busStop="smtuc_17_Portagem"/>
+        <ride busStop="smtuc_24_PracadaRepublica" lines="SMTUC_B"/>
+        <walk to="199427527#1"/>
+    </personFlow>
+    <personFlow id="pax_33" begin="0" end="1650" period="120" color="255,140,0">
+        <walk from="1036452926" busStop="smtuc_18_LojadoCidadao"/>
+        <ride busStop="smtuc_24_PracadaRepublica" lines="SMTUC_B"/>
+        <walk to="779645959"/>
+    </personFlow>
+    <personFlow id="pax_34" begin="0" end="1650" period="75" color="255,140,0">
+        <walk from="1444076521#1" busStop="smtuc_18_LojadoCidadao"/>
+        <ride busStop="smtuc_28_PracadaRepublica" lines="SMTUC_B"/>
+        <walk to="1085194354"/>
+    </personFlow>
+    <personFlow id="pax_35" begin="0" end="1650" period="90" color="255,140,0">
+        <walk from="1366357372" busStop="smtuc_19_PalaciodaJustica"/>
+        <ride busStop="smtuc_22_JardimdaManga" lines="SMTUC_B"/>
+        <walk to="58868441#2"/>
+    </personFlow>
+    <personFlow id="pax_36" begin="0" end="1650" period="75" color="255,140,0">
+        <walk from="1190079882#0" busStop="smtuc_19_PalaciodaJustica"/>
+        <ride busStop="smtuc_30_EstacaoNova" lines="SMTUC_B"/>
+        <walk to="1044483521#0"/>
+    </personFlow>
+    <personFlow id="pax_37" begin="0" end="1650" period="120" color="255,140,0">
+        <walk from="397376766" busStop="smtuc_20_FernaodeMagalhaes"/>
+        <ride busStop="smtuc_24_PracadaRepublica" lines="SMTUC_B"/>
+        <walk to="-779645959"/>
+    </personFlow>
+    <personFlow id="pax_38" begin="0" end="1650" period="120" color="255,140,0">
+        <walk from="-14007697#0" busStop="smtuc_20_FernaodeMagalhaes"/>
+        <ride busStop="smtuc_29_Manutencao" lines="SMTUC_B"/>
+        <walk to="-199417543"/>
+    </personFlow>
+    <personFlow id="pax_39" begin="0" end="1650" period="90" color="255,140,0">
+        <walk from="122530023#0" busStop="smtuc_21_LojadoCidadao"/>
+        <ride busStop="smtuc_22_JardimdaManga" lines="SMTUC_B"/>
+        <walk to="224042245"/>
+    </personFlow>
+    <personFlow id="pax_40" begin="0" end="1650" period="90" color="255,140,0">
+        <walk from="174858417#2" busStop="smtuc_21_LojadoCidadao"/>
+        <ride busStop="smtuc_23_MercadoMunicipal" lines="SMTUC_B"/>
+        <walk to="959825082#0"/>
+    </personFlow>
+    <personFlow id="pax_41" begin="0" end="1650" period="75" color="255,140,0">
+        <walk from="-44623991#1" busStop="smtuc_22_JardimdaManga"/>
+        <ride busStop="smtuc_27_ArcosdoJardimJardi" lines="SMTUC_B"/>
+        <walk to="-285454753#1"/>
+    </personFlow>
+    <personFlow id="pax_42" begin="0" end="1650" period="75" color="255,140,0">
+        <walk from="314271664" busStop="smtuc_22_JardimdaManga"/>
+        <ride busStop="smtuc_30_EstacaoNova" lines="SMTUC_B"/>
+        <walk to="51283546#2"/>
+    </personFlow>
+    <personFlow id="pax_43" begin="0" end="1650" period="60" color="255,140,0">
+        <walk from="210274879" busStop="smtuc_23_MercadoMunicipal"/>
+        <ride busStop="smtuc_28_PracadaRepublica" lines="SMTUC_B"/>
+        <walk to="112265804#1"/>
+    </personFlow>
+    <personFlow id="pax_44" begin="0" end="1650" period="75" color="255,140,0">
+        <walk from="-14007891#1" busStop="smtuc_23_MercadoMunicipal"/>
+        <ride busStop="smtuc_29_Manutencao" lines="SMTUC_B"/>
+        <walk to="-163593420"/>
+    </personFlow>
+    <personFlow id="pax_45" begin="0" end="1650" period="120" color="255,140,0">
+        <walk from="1434231614#0" busStop="smtuc_24_PracadaRepublica"/>
+        <ride busStop="smtuc_27_ArcosdoJardimJardi" lines="SMTUC_B"/>
+        <walk to="-15216712"/>
+    </personFlow>
+    <personFlow id="pax_46" begin="0" end="1650" period="60" color="255,140,0">
+        <walk from="121240197#0" busStop="smtuc_24_PracadaRepublica"/>
+        <ride busStop="smtuc_28_PracadaRepublica" lines="SMTUC_B"/>
+        <walk to="121623255"/>
+    </personFlow>
+    <personFlow id="pax_47" begin="0" end="1650" period="60" color="255,140,0">
+        <walk from="14381390#0" busStop="smtuc_25_CastroMatoso"/>
+        <ride busStop="smtuc_27_ArcosdoJardimJardi" lines="SMTUC_B"/>
+        <walk to="-286189075#2"/>
+    </personFlow>
+    <personFlow id="pax_48" begin="0" end="1650" period="120" color="255,140,0">
+        <walk from="1360926027#3" busStop="smtuc_25_CastroMatoso"/>
+        <ride busStop="smtuc_28_PracadaRepublica" lines="SMTUC_B"/>
+        <walk to="255422848#0"/>
+    </personFlow>
+    <personFlow id="pax_49" begin="0" end="1650" period="60" color="255,140,0">
+        <walk from="-1258029469" busStop="smtuc_26_AlamedaJulioHenriq"/>
+        <ride busStop="smtuc_28_PracadaRepublica" lines="SMTUC_B"/>
+        <walk to="1436354433#5"/>
+    </personFlow>
+    <personFlow id="pax_50" begin="0" end="1650" period="90" color="255,140,0">
+        <walk from="255736714" busStop="smtuc_26_AlamedaJulioHenriq"/>
+        <ride busStop="smtuc_29_Manutencao" lines="SMTUC_B"/>
+        <walk to="1222870382#9"/>
+    </personFlow>
+    <personFlow id="pax_51" begin="0" end="1650" period="60" color="255,140,0">
+        <walk from="285452025#2" busStop="smtuc_27_ArcosdoJardimJardi"/>
+        <ride busStop="smtuc_28_PracadaRepublica" lines="SMTUC_B"/>
+        <walk to="-14455161#1"/>
+    </personFlow>
+    <personFlow id="pax_52" begin="0" end="1650" period="90" color="255,140,0">
+        <walk from="14481483#3" busStop="smtuc_27_ArcosdoJardimJardi"/>
+        <ride busStop="smtuc_30_EstacaoNova" lines="SMTUC_B"/>
+        <walk to="1036452923"/>
+    </personFlow>
+    <personFlow id="pax_53" begin="0" end="1650" period="120" color="255,140,0">
+        <walk from="15008018#2" busStop="smtuc_28_PracadaRepublica"/>
+        <ride busStop="smtuc_29_Manutencao" lines="SMTUC_B"/>
+        <walk to="1436354424"/>
+    </personFlow>
+    <personFlow id="pax_54" begin="0" end="1650" period="60" color="255,140,0">
+        <walk from="58866220#0" busStop="smtuc_28_PracadaRepublica"/>
+        <ride busStop="smtuc_30_EstacaoNova" lines="SMTUC_B"/>
+        <walk to="1036099048#2"/>
+    </personFlow>
+    <personFlow id="pax_55" begin="0" end="1650" period="90" color="255,140,0">
+        <walk from="-175110162#1" busStop="smtuc_29_Manutencao"/>
+        <ride busStop="smtuc_30_EstacaoNova" lines="SMTUC_B"/>
+        <walk to="174858417#2"/>
+    </personFlow>
+    <personFlow id="pax_56" begin="0" end="1650" period="60" color="255,140,0">
+        <walk from="51283645#0" busStop="smm_Portagem_0"/>
+        <ride busStop="smm_Aeminium_1" lines="CoimbraB"/>
+        <walk to="169530712"/>
+    </personFlow>
+    <personFlow id="pax_57" begin="0" end="1650" period="60" color="255,140,0">
+        <walk from="225613477#1" busStop="smm_Portagem_0"/>
+        <ride busStop="smm_CasadoSal_4" lines="CoimbraB"/>
+        <walk to="1476658053"/>
+    </personFlow>
+    <personFlow id="pax_58" begin="0" end="1650" period="60" color="255,140,0">
+        <walk from="-1547575400" busStop="smm_Aeminium_1"/>
+        <ride busStop="smm_Arnado_2" lines="CoimbraB"/>
+        <walk to="-248165552#3"/>
+    </personFlow>
+    <personFlow id="pax_59" begin="0" end="1650" period="60" color="255,140,0">
+        <walk from="1036452926" busStop="smm_Aeminium_1"/>
+        <ride busStop="smm_CasadoSal_4" lines="CoimbraB"/>
+        <walk to="1522576356#1"/>
+    </personFlow>
+    <personFlow id="pax_60" begin="0" end="1650" period="120" color="255,140,0">
+        <walk from="58431554#3" busStop="smm_Arnado_2"/>
+        <ride busStop="smm_CasadoSal_4" lines="CoimbraB"/>
+        <walk to="1561745459#1"/>
+    </personFlow>
+    <personFlow id="pax_61" begin="0" end="1650" period="120" color="255,140,0">
+        <walk from="17911431#0" busStop="smm_Arnado_2"/>
+        <ride busStop="smm_CoimbraB_5" lines="CoimbraB"/>
+        <walk to="1550375415"/>
+    </personFlow>
+    <personFlow id="pax_62" begin="0" end="1650" period="90" color="255,140,0">
+        <walk from="174739387" busStop="smm_Acude_3"/>
+        <ride busStop="smm_CasadoSal_4" lines="CoimbraB"/>
+        <walk to="-21340766#0"/>
+    </personFlow>
+    <personFlow id="pax_63" begin="0" end="1650" period="120" color="255,140,0">
+        <walk from="-112543793#0" busStop="smm_Acude_3"/>
+        <ride busStop="smm_CoimbraB_5" lines="CoimbraB"/>
+        <walk to="-693485616#0"/>
+    </personFlow>
+    <personFlow id="pax_64" begin="0" end="1650" period="120" color="255,140,0">
+        <walk from="668964737#2" busStop="smm_CasadoSal_4"/>
+        <ride busStop="smm_CoimbraB_5" lines="CoimbraB"/>
+        <walk to="318305946#1"/>
+    </personFlow>
+    <personFlow id="pax_65" begin="0" end="1650" period="60" color="255,140,0">
+        <walk from="121178844" busStop="smm_CoimbraB_6"/>
+        <ride busStop="smm_Arnado_9" lines="CoimbraB"/>
+        <walk to="1380574741#0"/>
+    </personFlow>
+    <personFlow id="pax_66" begin="0" end="1650" period="75" color="255,140,0">
+        <walk from="477518099#1" busStop="smm_CoimbraB_6"/>
+        <ride busStop="smm_Aeminium_10" lines="CoimbraB"/>
+        <walk to="174858417#2"/>
+    </personFlow>
+    <personFlow id="pax_67" begin="0" end="1650" period="75" color="255,140,0">
+        <walk from="58470156#2" busStop="smm_CasadoSal_7"/>
+        <ride busStop="smm_Arnado_9" lines="CoimbraB"/>
+        <walk to="1444076521#4"/>
+    </personFlow>
+    <personFlow id="pax_68" begin="0" end="1650" period="120" color="255,140,0">
+        <walk from="1564314981" busStop="smm_CasadoSal_7"/>
+        <ride busStop="smm_Aeminium_10" lines="CoimbraB"/>
+        <walk to="1036452924#1"/>
+    </personFlow>
+    <personFlow id="pax_69" begin="0" end="1650" period="90" color="255,140,0">
+        <walk from="-740862213" busStop="smm_Acude_8"/>
+        <ride busStop="smm_Aeminium_10" lines="CoimbraB"/>
+        <walk to="225613477#6"/>
+    </personFlow>
+    <personFlow id="pax_70" begin="0" end="1650" period="120" color="255,140,0">
+        <walk from="668964734#1" busStop="smm_Acude_8"/>
+        <ride busStop="smm_Portagem_11" lines="CoimbraB"/>
+        <walk to="120807818#2"/>
+    </personFlow>
+    <personFlow id="pax_71" begin="0" end="1650" period="75" color="255,140,0">
+        <walk from="1380574744#3" busStop="smm_Arnado_9"/>
+        <ride busStop="smm_Aeminium_10" lines="CoimbraB"/>
+        <walk to="1036099045#1"/>
+    </personFlow>
+    <personFlow id="pax_72" begin="0" end="1650" period="75" color="255,140,0">
+        <walk from="-693293553#0" busStop="smm_Arnado_9"/>
+        <ride busStop="smm_Portagem_11" lines="CoimbraB"/>
+        <walk to="51283647#1"/>
+    </personFlow>
+    <personFlow id="pax_73" begin="0" end="1650" period="60" color="255,140,0">
+        <walk from="58433306#0" busStop="smm_Aeminium_10"/>
+        <ride busStop="smm_Portagem_11" lines="CoimbraB"/>
+        <walk to="101817837#1"/>
+    </personFlow>
+    <personFlow id="pax_74" begin="0" end="1650" period="60" color="255,140,0">
+        <walk from="299713892#0" busStop="smm_Portagem_0"/>
+        <ride busStop="smm_LojadoCidadao_12" lines="Republica"/>
+        <walk to="1564276701#0"/>
+    </personFlow>
+    <personFlow id="pax_75" begin="0" end="1650" period="90" color="255,140,0">
+        <walk from="122528647#3" busStop="smm_Portagem_0"/>
+        <ride busStop="smm_Camara_13" lines="Republica"/>
+        <walk to="959825086#3"/>
+    </personFlow>
+    <personFlow id="pax_76" begin="0" end="1650" period="120" color="255,140,0">
+        <walk from="397376768#1" busStop="smm_Aeminium_1"/>
+        <ride busStop="smm_Camara_13" lines="Republica"/>
+        <walk to="122528899#3"/>
+    </personFlow>
+    <personFlow id="pax_77" begin="0" end="1650" period="120" color="255,140,0">
+        <walk from="116224926" busStop="smm_Aeminium_1"/>
+        <ride busStop="smm_Republica_15" lines="Republica"/>
+        <walk to="-779645956#2"/>
+    </personFlow>
+    <personFlow id="pax_78" begin="0" end="1650" period="60" color="255,140,0">
+        <walk from="58473612#2" busStop="smm_LojadoCidadao_12"/>
+        <ride busStop="smm_Camara_13" lines="Republica"/>
+        <walk to="51287163"/>
+    </personFlow>
+    <personFlow id="pax_79" begin="0" end="1650" period="90" color="255,140,0">
+        <walk from="256875350#2" busStop="smm_LojadoCidadao_12"/>
+        <ride busStop="smm_Mercado_14" lines="Republica"/>
+        <walk to="314271664"/>
+    </personFlow>
+    <personFlow id="pax_80" begin="0" end="1650" period="75" color="255,140,0">
+        <walk from="1372103847#1" busStop="smm_Camara_13"/>
+        <ride busStop="smm_Mercado_14" lines="Republica"/>
+        <walk to="58868441#2"/>
+    </personFlow>
+    <personFlow id="pax_81" begin="0" end="1650" period="75" color="255,140,0">
+        <walk from="-1193449082" busStop="smm_Camara_13"/>
+        <ride busStop="smm_Republica_15" lines="Republica"/>
+        <walk to="1356602907"/>
+    </personFlow>
+    <personFlow id="pax_82" begin="0" end="1650" period="75" color="255,140,0">
+        <walk from="-321225592" busStop="smm_Mercado_14"/>
+        <ride busStop="smm_Republica_15" lines="Republica"/>
+        <walk to="1085194353"/>
+    </personFlow>
+    <personFlow id="pax_83" begin="0" end="1650" period="90" color="255,140,0">
+        <walk from="-15216712" busStop="smm_Republica_16"/>
+        <ride busStop="smm_Mercado_17" lines="Republica"/>
+        <walk to="51283562#0"/>
+    </personFlow>
+    <personFlow id="pax_84" begin="0" end="1650" period="75" color="255,140,0">
+        <walk from="1085194353" busStop="smm_Republica_16"/>
+        <ride busStop="smm_Aeminium_1" lines="Republica"/>
+        <walk to="1372103843#1"/>
+    </personFlow>
+    <personFlow id="pax_85" begin="0" end="1650" period="60" color="255,140,0">
+        <walk from="58866255#0" busStop="smm_Mercado_17"/>
+        <ride busStop="smm_Camara_18" lines="Republica"/>
+        <walk to="169529562"/>
+    </personFlow>
+    <personFlow id="pax_86" begin="0" end="1650" period="60" color="255,140,0">
+        <walk from="116228757" busStop="smm_Mercado_17"/>
+        <ride busStop="smm_Aeminium_1" lines="Republica"/>
+        <walk to="1036099048#2"/>
+    </personFlow>
+    <personFlow id="pax_87" begin="0" end="1650" period="75" color="255,140,0">
+        <walk from="14007697#1" busStop="smm_Camara_18"/>
+        <ride busStop="smm_Aeminium_1" lines="Republica"/>
+        <walk to="51283645#0"/>
+    </personFlow>
+    <personFlow id="pax_88" begin="0" end="1650" period="75" color="255,140,0">
+        <walk from="-44623991#1" busStop="smm_Camara_18"/>
+        <ride busStop="smm_Portagem_11" lines="Republica"/>
+        <walk to="251869819"/>
+    </personFlow>
+    <personFlow id="pax_89" begin="0" end="1650" period="120" color="255,140,0">
+        <walk from="174858417#1" busStop="smm_LojadoCidadao_19"/>
+        <ride busStop="smm_Aeminium_1" lines="Republica"/>
+        <walk to="1036099043#1"/>
+    </personFlow>
+    <personFlow id="pax_90" begin="0" end="1650" period="60" color="255,140,0">
+        <walk from="15228018" busStop="smm_LojadoCidadao_19"/>
+        <ride busStop="smm_Portagem_11" lines="Republica"/>
+        <walk to="781961090"/>
+    </personFlow>
+    <personFlow id="pax_91" begin="0" end="1650" period="120" color="255,140,0">
+        <walk from="116224926" busStop="smm_Aeminium_1"/>
+        <ride busStop="smm_Portagem_11" lines="Republica"/>
+        <walk to="122528646#1"/>
+    </personFlow>
+</routes>
